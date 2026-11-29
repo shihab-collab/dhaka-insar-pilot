@@ -1,0 +1,19 @@
+[13:40:24] P1 auxdata synced
+[13:40:24] P1 unzipping data/raw/S1A_IW_SLC__1SDV_20231119T120446_20231119T120513_051286_063002_3EDB.zip
+[13:42:21] P1 unzipping data/raw/S1A_IW_SLC__1SDV_20231201T120445_20231201T120512_051461_0635FC_8BBB.zip
+[13:44:57] P1 AOI bursts: subswath=IW2 bursts=9
+[13:46:26] P1 orbit+split done
+[13:52:24] P1 back-geocoding done
+P1 EXIT: 1
+[13:54:12] P1 resume: g2b ifg+deburst
+[13:58:22] P1 ifg+deburst done
+[13:58:22] P1 g3 topo+filter
+[14:01:02] P1 filter done
+[14:01:13] P1 g4 snaphu export
+[14:01:41] P1 snaphu export done
+grep: snaphu.conf: No such file or directory
+[14:01:41] P1 snaphu cmd not found in conf
+SNAPHU EXIT: 1
+SNAPHU EXIT: 137
+SNAPHU EXIT: 1
+SNAPHU EXIT: 0

@@ -1,0 +1,28 @@
+<graph id="snaphu_export">
+  <version>1.0</version>
+  <node id="Read">
+    <operator>Read</operator>
+    <sources/>
+    <parameters>
+      <file>${infile}</file>
+      <formatName>BEAM-DIMAP</formatName>
+    </parameters>
+  </node>
+  <node id="SnaphuExport">
+    <operator>SnaphuExport</operator>
+    <sources>
+      <sourceProduct refid="Read"/>
+    </sources>
+    <parameters>
+      <targetFolder>${targetFolder}</targetFolder>
+      <statCostMode>SMOOTH</statCostMode>
+      <initMethod>MCF</initMethod>
+      <numberOfTileRows>4</numberOfTileRows>
+      <numberOfTileCols>4</numberOfTileCols>
+      <numberOfProcessors>2</numberOfProcessors>
+      <rowOverlap>0</rowOverlap>
+      <colOverlap>0</colOverlap>
+      <tileCostThreshold>500</tileCostThreshold>
+    </parameters>
+  </node>
+</graph>

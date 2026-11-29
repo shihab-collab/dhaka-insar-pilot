@@ -1,0 +1,39 @@
+<graph id="snaphu_import">
+  <version>1.0</version>
+  <node id="Read-Ifg">
+    <operator>Read</operator>
+    <sources/>
+    <parameters>
+      <file>${ifgfile}</file>
+      <formatName>BEAM-DIMAP</formatName>
+    </parameters>
+  </node>
+  <node id="Read-Unw">
+    <operator>Read</operator>
+    <sources/>
+    <parameters>
+      <file>${unwhdr}</file>
+      <formatName>ENVI</formatName>
+    </parameters>
+  </node>
+  <node id="SnaphuImport">
+    <operator>SnaphuImport</operator>
+    <sources>
+      <sourceProduct refid="Read-Ifg"/>
+      <sourceProduct refid="Read-Unw"/>
+    </sources>
+    <parameters>
+      <doNotKeepWrapped>false</doNotKeepWrapped>
+    </parameters>
+  </node>
+  <node id="Write">
+    <operator>Write</operator>
+    <sources>
+      <sourceProduct refid="SnaphuImport"/>
+    </sources>
+    <parameters>
+      <file>${outfile}</file>
+      <formatName>BEAM-DIMAP</formatName>
+    </parameters>
+  </node>
+</graph>

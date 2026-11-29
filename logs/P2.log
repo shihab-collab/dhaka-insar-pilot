@@ -1,0 +1,70 @@
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+WARNING: eu.esa.sar.orbits.io.sentinel1.OrbitFileScraper: Unable to connect to http://step.esa.int/auxdata/orbits/Sentinel-1/POEORB/S1A/2023/12/: HTTP error fetching URL. Status=-1, URL=[http://step.esa.int/auxdata/orbits/Sentinel-1/POEORB/S1A/2023/12/]
+WARNING: eu.esa.sar.orbits.io.sentinel1.OrbitFileScraper: Unable to connect to http://step.esa.int/auxdata/orbits/Sentinel-1/POEORB/S1A/2023/11/: HTTP error fetching URL. Status=-1, URL=[http://step.esa.int/auxdata/orbits/Sentinel-1/POEORB/S1A/2023/11/]
+....10%....20%....30%....40%....50%....60%....70%....80%....90% done.
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+....10%....20%....30%....40%....50%....60%....70%....80%....90% done.
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing operator...
+20%....30%....40%....50%....60%....70%....80%....90%.... done.
+INFO: org.esa.snap.core.gpf.common.WriteOp: Start writing product master_split_Stack to /home/hatch/workspace/insar-pilot/work/P2/bgc.dim
+Writing...
+..12%..22%....32%....42%....52%....62%....72%....82%....92%... done.
+INFO: org.esa.snap.core.gpf.common.WriteOp: End writing product bgc to /home/hatch/workspace/insar-pilot/work/P2/bgc.dim
+INFO: org.esa.snap.core.gpf.common.WriteOp: Time: 145.376 s total, 96.467 ms per line, 0.003728 ms per pixel
+-- org.jblas INFO Deleting /tmp/jblas7662728133091212319/libjblas.so
+-- org.jblas INFO Deleting /tmp/jblas7662728133091212319/libjblas_arch_flavor.so
+-- org.jblas INFO Deleting /tmp/jblas7662728133091212319/libgfortran-5.so
+-- org.jblas INFO Deleting /tmp/jblas7662728133091212319/libquadmath-0.so
+-- org.jblas INFO Deleting /tmp/jblas7662728133091212319
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+....10%....20%....30%....40%....50%....60%....70%....80%....90% done.
+-- org.jblas INFO Deleting /tmp/jblas18444000058407653082/libjblas.so
+-- org.jblas INFO Deleting /tmp/jblas18444000058407653082/libjblas_arch_flavor.so
+-- org.jblas INFO Deleting /tmp/jblas18444000058407653082/libgfortran-5.so
+-- org.jblas INFO Deleting /tmp/jblas18444000058407653082/libquadmath-0.so
+-- org.jblas INFO Deleting /tmp/jblas18444000058407653082
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+....10%....20%....30%....40%....50%....60%....70%....80%....90% done.
+-- org.jblas INFO Deleting /tmp/jblas1115364926671404461/libjblas.so
+-- org.jblas INFO Deleting /tmp/jblas1115364926671404461/libjblas_arch_flavor.so
+-- org.jblas INFO Deleting /tmp/jblas1115364926671404461/libgfortran-5.so
+-- org.jblas INFO Deleting /tmp/jblas1115364926671404461/libquadmath-0.so
+-- org.jblas INFO Deleting /tmp/jblas1115364926671404461
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+...10%....21%....33%....44%...54%....65%....77%....88%. done.
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+...10%..20%...33%..43%..53%..63%..73%..83%.. done.
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+...10%....21%....33%....44%...54%....65%....77%....88%. done.

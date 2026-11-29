@@ -1,0 +1,17 @@
+[14:36:21] P3 start
+[14:40:51] P3 unzipped
+[14:40:51] P3 bursts: SUBSWATH=IW2 BURSTS=9
+[14:42:05] P3 orbit+split done
+[14:47:05] P3 resume: sync auxdata
+[14:48:02] P3 ifg+deburst done
+[14:49:52] P3 filter done
+[14:50:08] P3 AOI subset done
+[14:50:18] P3 QC export done
+P3 EXIT: 0
+[14:51:07] P3 redo: Back-Geocoding
+[14:56:55] P3 back-geocoding done
+[14:58:06] P3 ifg+deburst done
+[15:00:48] P3 filter done
+[15:01:02] P3 AOI subset done
+[15:01:13] P3 QC export done
+P3 REDO EXIT: 0

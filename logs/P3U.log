@@ -1,0 +1,168 @@
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+....10%....20%....30%....40%....50%....60%....70%....80%....90% done.
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+INFO: eu.esa.sar.io.sentinel1.Sentinel1Level1Directory: Less than 8K RAM. Using FileCacheImageInputStream
+....10%....20%....30%....40%....50%....60%....70%....80%....90% done.
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing operator...
+20%....30%....40%....50%....60%....70%....80%....90%.... done.
+INFO: org.esa.snap.core.gpf.common.WriteOp: Start writing product master_split_Stack to /home/hatch/workspace/insar-pilot/work/P3U/bgc.dim
+Writing...
+..12%..22%....32%....42%....52%....62%....72%....82%....92%... done.
+INFO: org.esa.snap.core.gpf.common.WriteOp: End writing product bgc to /home/hatch/workspace/insar-pilot/work/P3U/bgc.dim
+INFO: org.esa.snap.core.gpf.common.WriteOp: Time: 328.131 s total, 108.869 ms per line, 0.004207 ms per pixel
+-- org.jblas INFO Deleting /tmp/jblas6023573951948976067/libjblas.so
+-- org.jblas INFO Deleting /tmp/jblas6023573951948976067/libjblas_arch_flavor.so
+-- org.jblas INFO Deleting /tmp/jblas6023573951948976067/libgfortran-5.so
+-- org.jblas INFO Deleting /tmp/jblas6023573951948976067/libquadmath-0.so
+-- org.jblas INFO Deleting /tmp/jblas6023573951948976067
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+....10%....20%....30%....40%....50%....60%....70%....80%....90% done.
+-- org.jblas INFO Deleting /tmp/jblas16896206720036181165/libjblas.so
+-- org.jblas INFO Deleting /tmp/jblas16896206720036181165/libjblas_arch_flavor.so
+-- org.jblas INFO Deleting /tmp/jblas16896206720036181165/libgfortran-5.so
+-- org.jblas INFO Deleting /tmp/jblas16896206720036181165/libquadmath-0.so
+-- org.jblas INFO Deleting /tmp/jblas16896206720036181165
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+....10%....20%....30%....40%....50%....60%....70%....80%....90% done.
+-- org.jblas INFO Deleting /tmp/jblas16082690787148443383/libjblas.so
+-- org.jblas INFO Deleting /tmp/jblas16082690787148443383/libjblas_arch_flavor.so
+-- org.jblas INFO Deleting /tmp/jblas16082690787148443383/libgfortran-5.so
+-- org.jblas INFO Deleting /tmp/jblas16082690787148443383/libquadmath-0.so
+-- org.jblas INFO Deleting /tmp/jblas16082690787148443383
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+....10%....20%....30%....40%....50%....60%....70%....80%....90% done.
+-- org.jblas INFO Deleting /tmp/jblas9408314404639399105/libjblas.so
+-- org.jblas INFO Deleting /tmp/jblas9408314404639399105/libjblas_arch_flavor.so
+-- org.jblas INFO Deleting /tmp/jblas9408314404639399105/libgfortran-5.so
+-- org.jblas INFO Deleting /tmp/jblas9408314404639399105/libquadmath-0.so
+-- org.jblas INFO Deleting /tmp/jblas9408314404639399105
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+...10%....21%....33%....44%...54%....65%....77%....88%. done.
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+Executing processing graph
+.12%..24%.36%.48%.60%.72%.84%. done.
+INFO: org.esa.snap.core.gpf.operators.tooladapter.ToolAdapterIO: Initializing external tool adapters
+INFO: org.esa.snap.core.util.EngineVersionCheckActivator: Please check regularly for new updates for the best SNAP experience.
+java.io.IOException: Invalid Http response
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1724)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1614)
+	at java.base/java.net.URL.openStream(URL.java:1325)
+	at org.esa.snap.core.util.VersionChecker.getRemoteVersion(VersionChecker.java:144)
+	at org.esa.snap.core.util.VersionChecker.checkForNewRelease(VersionChecker.java:92)
+	at org.esa.snap.core.util.EngineVersionCheckActivator.start(EngineVersionCheckActivator.java:21)
+	at org.esa.snap.runtime.Engine.informActivators(Engine.java:223)
+	at org.esa.snap.runtime.Engine.lambda$start$0(Engine.java:122)
+	at org.esa.snap.runtime.Engine.runClientCode(Engine.java:190)
+	at org.esa.snap.runtime.Engine.start(Engine.java:122)
+	at org.esa.snap.runtime.Engine.start(Engine.java:91)
+	at org.esa.snap.runtime.Launcher.run(Launcher.java:51)
+	at org.esa.snap.runtime.Launcher.main(Launcher.java:31)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.exe4j.runtime.LauncherEngine.launch(LauncherEngine.java:84)
+	at com.install4j.runtime.launcher.UnixLauncher.start(UnixLauncher.java:71)
+	at install4j.org.esa.snap.runtime.Launcher_gpt.main(Unknown Source)
+WARNING: org.esa.snap.core.util.VersionChecker: Not able to check for new SNAP version. Remote version could not be retrieved.
+Executing processing graph
+INFO: eu.esa.sar.sar.gpf.geometric.RangeDopplerGeocodingOp: Terrain-Correction: InSAR source detected (coregistered stack / coherence band with complex pairs) ? geocoding complex data as complex and carrying the Phase band, instead of collapsing to Intensity. Select bands explicitly to override.
+ done.
+java.lang.ArithmeticException: / by zero
+	at javax.media.jai.PlanarImage.XToTileX(Unknown Source)
+	at org.esa.snap.core.gpf.internal.OperatorImageTileStack.createLocks(OperatorImageTileStack.java:191)
+	at org.esa.snap.core.gpf.internal.OperatorContext.setTargetImages(OperatorContext.java:768)
+	at org.esa.snap.core.gpf.internal.OperatorContext.initializeOperator(OperatorContext.java:550)
+	at org.esa.snap.core.gpf.internal.OperatorContext.getTargetProduct(OperatorContext.java:295)
+	at org.esa.snap.core.gpf.Operator.getTargetProduct(Operator.java:362)
+	at org.esa.snap.core.gpf.graph.NodeContext.initTargetProduct(NodeContext.java:71)
+	at org.esa.snap.core.gpf.graph.GraphContext.initNodeContext(GraphContext.java:213)
+	at org.esa.snap.core.gpf.graph.GraphContext.initNodeContext(GraphContext.java:195)
+	at org.esa.snap.core.gpf.graph.GraphContext.initNodeContext(GraphContext.java:195)
+	at org.esa.snap.core.gpf.graph.GraphContext.initOutput(GraphContext.java:179)
+	at org.esa.snap.core.gpf.graph.GraphContext.init(GraphContext.java:98)
+	at org.esa.snap.core.gpf.graph.GraphContext.<init>(GraphContext.java:83)
+	at org.esa.snap.core.gpf.graph.GraphContext.<init>(GraphContext.java:94)
+	at org.esa.snap.core.gpf.graph.GraphContext.<init>(GraphContext.java:58)
+	at org.esa.snap.core.gpf.graph.GraphProcessor.executeGraph(GraphProcessor.java:127)
+	at org.esa.snap.core.gpf.main.DefaultCommandLineContext.executeGraph(DefaultCommandLineContext.java:115)
+	at org.esa.snap.core.gpf.main.CommandLineTool.executeGraph(CommandLineTool.java:611)
+	at org.esa.snap.core.gpf.main.CommandLineTool.runGraph(CommandLineTool.java:440)
+	at org.esa.snap.core.gpf.main.CommandLineTool.runGraphOrOperator(CommandLineTool.java:325)
+	at org.esa.snap.core.gpf.main.CommandLineTool.run(CommandLineTool.java:226)
+	at org.esa.snap.core.gpf.main.CommandLineTool.run(CommandLineTool.java:131)
+	at org.esa.snap.core.gpf.main.GPT.run(GPT.java:66)
+	at org.esa.snap.core.gpf.main.GPT.main(GPT.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.esa.snap.runtime.Launcher.lambda$run$0(Launcher.java:55)
+	at org.esa.snap.runtime.Engine.runClientCode(Engine.java:190)
+	at org.esa.snap.runtime.Launcher.run(Launcher.java:51)
+	at org.esa.snap.runtime.Launcher.main(Launcher.java:31)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.exe4j.runtime.LauncherEngine.launch(LauncherEngine.java:84)
+	at com.install4j.runtime.launcher.UnixLauncher.start(UnixLauncher.java:71)
+	at install4j.org.esa.snap.runtime.Launcher_gpt.main(Unknown Source)
+
+Error: / by zero
+java.lang.ArithmeticException: / by zero
+	at javax.media.jai.PlanarImage.XToTileX(Unknown Source)
+	at org.esa.snap.core.gpf.internal.OperatorImageTileStack.createLocks(OperatorImageTileStack.java:191)
+	at org.esa.snap.core.gpf.internal.OperatorContext.setTargetImages(OperatorContext.java:768)
+	at org.esa.snap.core.gpf.internal.OperatorContext.initializeOperator(OperatorContext.java:550)
+	at org.esa.snap.core.gpf.internal.OperatorContext.getTargetProduct(OperatorContext.java:295)
+	at org.esa.snap.core.gpf.Operator.getTargetProduct(Operator.java:362)
+	at org.esa.snap.core.gpf.graph.NodeContext.initTargetProduct(NodeContext.java:71)
+	at org.esa.snap.core.gpf.graph.GraphContext.initNodeContext(GraphContext.java:213)
+	at org.esa.snap.core.gpf.graph.GraphContext.initNodeContext(GraphContext.java:195)
+	at org.esa.snap.core.gpf.graph.GraphContext.initNodeContext(GraphContext.java:195)
+	at org.esa.snap.core.gpf.graph.GraphContext.initOutput(GraphContext.java:179)
+	at org.esa.snap.core.gpf.graph.GraphContext.init(GraphContext.java:98)
+	at org.esa.snap.core.gpf.graph.GraphContext.<init>(GraphContext.java:83)
+	at org.esa.snap.core.gpf.graph.GraphContext.<init>(GraphContext.java:94)
+	at org.esa.snap.core.gpf.graph.GraphContext.<init>(GraphContext.java:58)
+	at org.esa.snap.core.gpf.graph.GraphProcessor.executeGraph(GraphProcessor.java:127)
+	at org.esa.snap.core.gpf.main.DefaultCommandLineContext.executeGraph(DefaultCommandLineContext.java:115)
+	at org.esa.snap.core.gpf.main.CommandLineTool.executeGraph(CommandLineTool.java:611)
+	at org.esa.snap.core.gpf.main.CommandLineTool.runGraph(CommandLineTool.java:440)
+	at org.esa.snap.core.gpf.main.CommandLineTool.runGraphOrOperator(CommandLineTool.java:325)
+	at org.esa.snap.core.gpf.main.CommandLineTool.run(CommandLineTool.java:226)
+	at org.esa.snap.core.gpf.main.CommandLineTool.run(CommandLineTool.java:131)
+	at org.esa.snap.core.gpf.main.GPT.run(GPT.java:66)
+	at org.esa.snap.core.gpf.main.GPT.main(GPT.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.esa.snap.runtime.Launcher.lambda$run$0(Launcher.java:55)
+	at org.esa.snap.runtime.Engine.runClientCode(Engine.java:190)
+	at org.esa.snap.runtime.Launcher.run(Launcher.java:51)
+	at org.esa.snap.runtime.Launcher.main(Launcher.java:31)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at com.exe4j.runtime.LauncherEngine.launch(LauncherEngine.java:84)
+	at com.install4j.runtime.launcher.UnixLauncher.start(UnixLauncher.java:71)
+	at install4j.org.esa.snap.runtime.Launcher_gpt.main(Unknown Source)
